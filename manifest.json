@@ -3,7 +3,7 @@
   "name": "mp",
   "display_name": "Multi-Provider LLM Gateway",
   "icon": ".claude-plugin/icon.png",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Use external OpenAI-compatible and Anthropic-compatible LLM providers (CLIProxyAPI/CPA, OpenRouter, OpenAI, Gemini, DeepSeek, Groq, LiteLLM, Ollama) inside official Claude Desktop & Claude Code with a full LLM Providers & Model Catalog UI.",
   "author": {
     "name": "lengoc-me",

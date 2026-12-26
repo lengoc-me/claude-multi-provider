@@ -1,6 +1,6 @@
 {
   "name": "mp",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Connect external OpenAI-compatible and Anthropic-compatible LLM providers (CLIProxyAPI/CPA, OpenRouter, OpenAI, Gemini, DeepSeek, Groq, LiteLLM, Ollama) with sticky zero-Claude-token /mp:use session routing, a built-in LLM Providers & Model Catalog UI, subagents, slash commands, and optional local gateway.",
   "author": {
     "name": "lengoc-me",

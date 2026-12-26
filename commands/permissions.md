@@ -1,10 +1,8 @@
 ---
-description: Preview or apply a safe project-local acceptEdits + permissions.allow preset for non-Claude models ahead of Anthropic's 2027-02-16 Auto Mode server-side cutoff
+description: Preview or explicitly merge project-local read and search permissions
 argument-hint: "[preview | apply]"
 ---
 
-Inspect or apply the `claude-multi-provider` Auto Mode readiness & permission preset:
+The local UserPromptSubmit hook handles this command. If the hook did not run, do not edit settings manually. Report that the preset is unavailable.
 
-- Intercepted locally by `hooks/hooks.json` (`UserPromptSubmit`) with **0 Claude tokens**.
-- `/mp:permissions` (or `/mp:permissions preview`) displays the non-destructive `.claude/settings.local.json` preset (`defaultMode: "acceptEdits"` + safe read/search/MCP allow rules paired with `lnc-guard` guardrails) and Hybrid Orchestration (`/mp:use <model> --agentic`) options.
-- `/mp:permissions apply` merges the preset into `<workspace>/.claude/settings.local.json` (creating a `.bak` backup if the file already exists) while keeping deploy, destructive shell, and protected config mutations gated.
+Preview lists new rules. Apply preserves existing defaults, adds acceptEdits only when no inspected default exists, and backs up changed settings. No model calls are granted. Search tools can transmit data. Use /mp:doctor to inspect configuration, not to verify live checks.

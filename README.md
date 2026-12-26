@@ -150,3 +150,9 @@ npm run security:audit  # Secret & private-endpoint audit across tree & git hist
 Copyright © 2026 [lengoc-me](https://github.com/lengoc-me).
 
 Licensed under the [Elastic License 2.0 (ELv2)](./LICENSE). Free to use, copy, modify, and distribute for local or internal use; you may not provide the software to third parties as a hosted or managed service.
+
+## Auto Mode readiness (1.4.1)
+
+Run `/mp:doctor` in the Code plugin to inspect the host, external pin, session mode and local settings. It does not contact a provider. Hook entries and MCP namespace hints from permission rules do not prove live availability or enforcement. `/mp:use <model> --agentic` requests delegation, not a host switch. Select a supported Claude host separately for Auto Mode.
+
+Review `/mp:permissions preview` before `/mp:permissions apply`. The latter merges read/search rules into `.claude/settings.local.json`, preserving existing modes and grants. Without a local, project or user default it sets `acceptEdits`, which can allow automatic edits without Auto Mode review. Managed policy and session overrides may differ. MCP searches may send data off-device. Grant any inference tools separately in the host UI after checking their actual namespace, data policy and costs. Keep local settings and their `settings.local.json.*.bak` backups private and out of version control.

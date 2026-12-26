@@ -2,6 +2,11 @@
 
 All notable changes to `claude-multi-provider` are documented in this file.
 
+## [1.4.1] - 2026-12-26
+
+- Add read-only `/mp:doctor`, Claude Fable recognition and conservative Auto Mode labels. Agentic pins never switch the host.
+- Validate project settings before merging, preserve conflicting defaults, use unique backups and avoid granting inference tools. Existing grants are not revoked.
+
 ## [1.4.0] - 2026-12-26
 
 ### Added
